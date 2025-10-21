@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Splitter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div id="container">
+        
+        <div id="input">
+            <label id="bill">Bill</label>
+            <input type="number" id="amount">
+            <label id="tip">Select Tip</label>
+            <div id="tipbtn">
+                <button type="button" disabled id="zero" class="tipbutton">0%</button >
+
+                <button type="button" disabled id="five" class="tipbutton">5%</button >
+
+                <button  type="button" disabled id="ten" class="tipbutton">10%</button >
+
+                <button  type="button" disabled id="fifteen" class="tipbutton">15%</button >
+
+                <button  type="button" disabled id="twentyfive" class="tipbutton">25%</button >
+
+                <button type="button" disabled id="fifty" class="tipbutton">50%</button>
+            </div>
+            <input type="number" id="custtip" placeholder="Custom Tip" disabled>
+            <label id="people">Number of People</label>
+            <input type="number" id="npeople" placeholder="No. of people" disabled>
+            <button type="button" id="inpbtn" disabled>Generate Bill</button>
+
+
+        </div>
+
+        <div id="output">
+
+            <div id="tipamt">
+                <label>Tip Amount</label>
+                <span id="tipamount"></span>
+            </div>
+
+            <div id="total">
+                <label>Total</label>
+                <span id="fulltotal"></span>
+            </div>
+
+            <div id="eachperson">
+                <label>Each Person Bill</label>
+                <span id="splitbill"></span>
+            </div>
+
+            <button type="reset" id="reset" disabled>Reset</button>
+
+        </div>
+    </div>
+    
+</body>
+</html>
